@@ -1,6 +1,6 @@
 cask "humon" do
-  version "0.1.7"
-  sha256 "66d75ea78bd29e6e2341699184890e90dbd4c32f3723665bdd2e07e0ce9023bd"
+  version "0.1.8"
+  sha256 "91787ed9497830cfaa6b37bbb6faed30d7f5584452bbea3bb41f6da379f611d1"
 
   url "https://github.com/yldrmzffr/humon/releases/download/v#{version}/humon-#{version}-macos-universal.zip"
   name "humon"
